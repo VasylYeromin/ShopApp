@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.dark-mode {
+    background-color: #111;
+    color: white;
+}
+
+.dark-mode input {
+    background-color: #222;
+    color: white;
+    border-color: #555;
+}
+
+.dark-mode label {
+    color: #ddd;
+}
+
+.dark-mode p {
+    color: #ccc;
+}
+
+.dark-mode div {
+    background-color: transparent;
+}

@@ -1,0 +1,247 @@
+backgrounds in section Meat.jsx
+
+remove mt-11 in banner section (margin-top)
+
+details, mt-11 mb-11 on input in Meat section DONE
+
+1 input about food in navbar section DONE
+
+change bg-color in details in meat section 18.10 DONE
+
+change bg-colors in details (meat section) 22.10 DONE
+
+change bg-color Top Rated Products for you (banner section) (text-center) 22.10 DONE
+
+change colors (p) (meat section) 24.10 DONE
+
+change bg color on a (navbar section, classes) 27.10 DONE
+
+h1 (navbar section) 27.10 DONE
+
+other info (input, button, function, icons) (other section) 28.10 DONE
+
+Updates section 29.10 DONE
+
+Sales upto 27% off icons (banner section) 29.10 DONE
+
+icons (update section) 30.10 DONE
+
+icons (other section) 31.10 DONE
+
+search, Click to order something, icons (navbar section)  01.11 DONE
+
+Dark / light mode (navbar) 04.11 DONE
+
+You can Find make button (navbar section) 05.11 DONE
+
+You can find change bg-color on Top products (navbar) 06.11 DONE
+
+follow us (other section) 02.11 DONE
+
+colors on input (soon section) 05.11 DONE
+
+change bg color (banner section) 02.11 DONE
+
+cursor-pointer on Summer shirts sale upto 25% off (banner section) 05.11 DONE
+
+Section with food (change color) 07.11 DONE
+
+change colors info1 - 3 (products) 11.11 DONE
+
+icons (products) 12.11 DONE
+
+List of products (banner) 12.11 DONE
+///////////////////
+Sales on food (meat) 15.11 DONE
+
+remove mt-11 mb-11 (navbar) 15.11 DONE
+
+Send your soon food (food) 15.11 DONE
+
+Food from home (food) 16.11 DONE
+
+soon products hover effect (meat) 16.11 DONE
+
+send soon products (banner) 15.11 DONE
+
+reviews (banner) 16.11 DONE
+
+List of products / other, hover effect (banner) 16.11 DONE
+
+make 2 account (subscribe) 17.11 DONE
+
+remove mt-11 mb-11 (other) 17.11 DONE
+
+Drink with AI (meat) 17.11 DONE
+
+food from other countries (meat) 18.11 DONE
+/////////////////////////
+send your future food (meat) 19.11 DONE
+
+make 1 submit section for all section (submitties) 21.11 DONE
+
+make functions (submit) 21.11 DONE
+
+another inputs for account - 2 (subscribe) 20.11 DONE
+
+Send your updates about sales (banner) (hover effect) 21.11 DONE
+
+Limited products (banner) 22.11 DONE
+
+Limited products in food (food) 23.11 DONE
+
+Send your updates about soon items (soon) 23.11 DONE
+
+Send your updates about subscribes (other) 23.11 DONE
+
+updates about pages (submit) 27.11 DONE
+
+Updates about bundles (submit) 27.11 DONE
+
+upcoming products (banner) 28.11 DONE
+
+change input (banner) 28.11 DONE
+
+Our logo (navbar) 30.11 DONE
+
+change buttons (navbar) 03.12 DONE
+
+change other section (other) 03.12 DONE
+
+Send your updates to this section (foot) 05.12 DONE
+
+add new inputs (other) 05.12 DONE
+
+add icons (other) SOON
+
+About pages (submit) 09.12 DONE
+
+details in navbar 09.12
+
+input in follow (navbar) 10.12
+
+navbar 11.12 DONE
+
+subscribe 11.12 DONE
+
+submit 11.12 DONE
+
+products 11.12 DONE
+
+footer 11.12 DONE
+
+top products 13.12 DONE
+
+meat 13.12 DONE
+
+Sales on (banner) 19.12 DONE
+
+change other 19.12 DONE
+
+Sales on clothes for pets (banner)  27.12 DONE
+
+Updates about pages and sections (submit) SOON
+
+change other 02.12 DONE
+
+List section (submit) 04.01 DONE
+
+Updates about sales on clothes and food (submit) 07.01 DONE
+
+change footer 13.01 DONE
+
+meat 13.01 DONE
+
+Soon food (meat) 07.01 DONE
+
+Send your update to every thing - clothes, food, subscribe, other (navbar) 28.11 DONE
+
+updates section 03.12
+
+input with social and platform (foot) 05.12 DONE
+
+change section (start) 24.11 DONE
+
+Send your updates about sales (meat) 22.11 DONE
+
+Send your updates about sales (other) 23.11 DONE
+
+Send your fav clothes (banner) 26.11 DONE
+
+Send your fav food (meat) 24.11 DONE
+
+write your upcoming food (meat) 27.11 DONE
+
+upcoming food, products (banner, meat) 25.11 DONE
+
+Send your updates about sales (submit) 24.11
+
+send future products (banner) 19.11 DONE
+/////////////////////////////////
+list of food with sales (meat) 18.11 DONE
+
+add <h1> on every button (Sushi styles) </h1> (meat) 18.11 DONE
+
+add className (soon) 17.11 DONE
+
+remove p and add button (soon) 16.11 DONE
+
+add on h1 className (soon) 17.11 DONE
+
+
+add text-center, justify-center (navbar) 17.11 DONE
+
+change color (input, icons) (footer) 16.11 DONE
+
+Search sales (banner) 16.11 DONE
+
+Food from delivery (meat) 16.11 DONE
+
+change colors (popup) 15.11 DONE
+
+make details, name, adress (popup) 15.11 DONE
+
+make rounded (popup) 16.11
+
+////////////////////
+change colors (navbar) 14.11 DONE
+
+add hover effect (other) 14.11 DONE
+
+add new inputs to subscribe (subscribe) 12.11 DONE
+
+function add to cart (products) 13.11 DONE
+
+function to save (products) 13.11 DONE
+
+function to wishlist (products) 14.11 DONE
+
+add more info (products) 14.11 DONE
+
+All info (products) bg-black 14.11 DONE
+
+products 14.11 DONE
+
+navbar 13.11 DONE
+
+Main subscribes (other) 09.11 DONE
+
+replace subscribe on 2 place DONE
+
+other section add h1 01.11 DONE
+
+soon section 30.10 DONE
+
+change color (meat section) 30.10 DONE
+
+add more socials (other section) 28.10 DONE
+
+<IoIosAddCircleOutline className='hover:scale-105 duration-200 text-amber-600 text-2xl cursor-pointer' /> (delete and add onClick on Save) (navbar section) 27.10 DONE
+
+navbar 17.02 DONE
+
+meat 19.02 DONE
+
+submit 28.02 DONE
+
+support and sales in 1 select SOON
